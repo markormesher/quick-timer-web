@@ -19,7 +19,7 @@
     "vite": "8.4.0"
   },
   "license": "AGPL-2.0",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.25.1",
   "dependencies": {
     "material-symbols": "^0.49.0",
     "react": "^19.1.1",
